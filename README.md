@@ -124,7 +124,7 @@ Returns tasks based on the currently selected filter.
 ### How to Run
 Clone the repo:
 
-git clone https://github.com/Sylviedistribution/redux_checkpoint
+git clone https://github.com/baahappiahgodfred-star1/redux_checkpoint-new
 
 Install dependencies:
 npm install
@@ -144,4 +144,4 @@ Form validation prevents invalid tasks from being added or edited.
 localStorage ensures tasks persist across page reloads.
 
 Author
-Sylvestre IBOMBO GAKOSSO
+Godfred Appiah Baah
